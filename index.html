@@ -1,0 +1,156 @@
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>shopix</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SZ0b1xgR+fhvE9Vq+Kz8v+I7l+fujdql7yf2pLt+7/jI3zYecphDtb+MGwKXjGzDNZmyL0u0k2jT8DeGgjKgfQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+  body {
+    background: linear-gradient(135deg, #ffb98a, #0e1a33);
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+  }.header-img-container { position: relative; width: 100%; max-width: 500px; margin: 0 auto; overflow: hidden; }
+
+.header-img-container img { width: 100%; height: auto; display: block; border: none; box-shadow: none; border-radius: 0; mask-image: linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,1) 15%, rgba(0,0,0,1) 85%, rgba(0,0,0,0)); -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,1) 15%, rgba(0,0,0,1) 85%, rgba(0,0,0,0)); mask-repeat: no-repeat; mask-size: cover; -webkit-mask-repeat: no-repeat; -webkit-mask-size: cover; }
+
+form { background: rgba(255, 255, 255, 0.15); padding: 25px; border-radius: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.25); backdrop-filter: blur(8px); margin: 20px; }
+
+input, textarea, select { width: 100%; padding: 12px; border: 2px solid #ffb98a; border-radius: 12px; margin-bottom: 12px; font-size: 16px; background: rgba(255,255,255,0.35); color: #000; transition: 0.3s; -webkit-appearance: none; -moz-appearance: none; appearance: none; background-image: url('data:image/svg+xml;utf8,<svg fill="%23ff8c42" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>'); background-repeat: no-repeat; background-position: right 12px center; background-size: 16px; }
+
+input:focus, select:focus, textarea:focus { border-color: #ff8c42; box-shadow: 0 0 8px rgba(255,140,66,0.7); outline: none; }
+
+button { background: #ff8c42; color: #fff; border: none; padding: 14px; font-size: 18px; width: 100%; border-radius: 14px; cursor: pointer; transition: 0.3s; }
+
+button:hover { background: #e6762e; }
+
+footer { margin-top: 30px; text-align: center; color: #fff; font-size: 17px; line-height: 1.8; }
+
+footer i { margin-right: 8px; color: #ff8c42; } </style>
+
+</head>
+<body>
+  <div class="wrap">
+    <header class="header-img-container">
+      <img src="shopix.jpg" alt="shopix">
+    </header><div class="card" role="main">
+  <form id="orderForm" autocomplete="on">
+    <div>
+      <label for="fname">الاسم</label>
+      <input id="fname" name="first_name" required minlength="2" placeholder="مثال: محمد" />
+    </div>
+    <div>
+      <label for="lname">اللقب</label>
+      <input id="lname" name="last_name" required minlength="2" placeholder="مثال: بن علي" />
+    </div>
+    <div>
+      <label for="phone">رقم الهاتف</label>
+      <input id="phone" name="phone" required pattern="^[0-9+\-\s()]{6,20}$" placeholder="مثال: 0555 123 456" />
+    </div>
+    <div>
+      <label for="state">الولاية</label>
+      <select id="state" name="state" required>
+        <option value="" disabled selected>اختر الولاية</option>
+        <option>أدرار</option>
+        <option>الشلف</option>
+        <option>الأغواط</option>
+        <option>أم البواقي</option>
+        <option>باتنة</option>
+        <option>بجاية</option>
+        <option>بسكرة</option>
+        <option>بشار</option>
+        <option>البليدة</option>
+        <option>البويرة</option>
+        <option>تمنراست</option>
+        <option>تبسة</option>
+        <option>تلمسان</option>
+        <option>تيارت</option>
+        <option>تيزي وزو</option>
+        <option>الجزائر</option>
+        <option>الجلفة</option>
+        <option>جيجل</option>
+        <option>سطيف</option>
+        <option>سعيدة</option>
+        <option>سكيكدة</option>
+        <option>سيدي بلعباس</option>
+        <option>عنابة</option>
+        <option>قالمة</option>
+        <option>قسنطينة</option>
+        <option>المدية</option>
+        <option>مستغانم</option>
+        <option>المسيلة</option>
+        <option>معسكر</option>
+        <option>ورقلة</option>
+        <option>وهران</option>
+        <option>البيض</option>
+        <option>إليزي</option>
+        <option>برج بوعريريج</option>
+        <option>بومرداس</option>
+        <option>الطارف</option>
+        <option>تندوف</option>
+        <option>تيسمسيلت</option>
+        <option>الوادي</option>
+        <option>خنشلة</option>
+        <option>سوق أهراس</option>
+        <option>تيبازة</option>
+        <option>ميلة</option>
+        <option>عين الدفلى</option>
+        <option>النعامة</option>
+        <option>عين تموشنت</option>
+        <option>غرداية</option>
+        <option>غليزان</option>
+        <option>تيميمون</option>
+        <option>برج باجي مختار</option>
+        <option>أولاد جلال</option>
+        <option>بني عباس</option>
+        <option>إن صالح</option>
+        <option>إن قزام</option>
+        <option>تقرت</option>
+        <option>جانت</option>
+        <option>المغير</option>
+        <option>المنيعة</option>
+      </select>
+    </div>
+    <div class="full">
+      <label for="city">المدينة</label>
+      <input id="city" name="city" required placeholder="المدينة" />
+    </div>
+    <div class="full">
+      <label for="note">ملاحظة / عنوان التوصيل (اختياري)</label>
+      <textarea id="note" name="note" rows="3" placeholder="مثال: قرب المسجد - رقم الطابق"></textarea>
+    </div>
+    <div class="full actions">
+      <div style="flex:1">
+        <div class="note">سيتم إرسال طلبك بعد تعبئة جميع المعلومات.</div>
+        <div id="message"></div>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button type="submit" id="submitBtn">اطلب الآن</button>
+        <button type="button" id="clearBtn" style="background:#eee;color:#222">مسح</button>
+      </div>
+    </div>
+  </form>
+</div>
+
+  </div>  <footer>
+    <div><i class="fas fa-phone"></i> الهاتف: <strong>0796024565</strong></div>
+    <div><i class="fab fa-facebook"></i> فيسبوك: <strong>Shopix</strong></div>
+    <div><i class="fab fa-instagram"></i> إنستغرام: <strong>Shopix</strong></div>
+  </footer>  <script>
+    const form = document.getElementById("orderForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const clearBtn = document.getElementById("clearBtn");
+    clearBtn.addEventListener("click", () => { form.reset(); });
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const values = Object.fromEntries(data.entries());
+      const subject = encodeURIComponent("طلب جديد - shopix");
+      const body = encodeURIComponent(`الاسم: ${values.first_name}\nاللقب: ${values.last_name}\nالهاتف: ${values.phone}\nالولاية: ${values.state}\nالمدينة: ${values.city}\nالملاحظة: ${values.note || "-"}\n`);
+      window.location = `mailto:Housseinnoui44@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script></body>
+</html>
